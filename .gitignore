@@ -1,0 +1,37 @@
+# XAMPP / Local environment
+xampp/
+webalizer/
+bitnami.css
+dashboard/
+adminlogin
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Uploads (user-generated content — don't commit)
+uploads/videos/*
+uploads/**/*.mp4
+uploads/**/*.mov
+uploads/**/*.avi
+!uploads/.gitkeep
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor folders
+.vscode/
+.idea/
+
+# Node (if any tooling is added later)
+node_modules/
+
+# Logs
+*.log
+error_log
+
+# PHP cache
+*.cache
