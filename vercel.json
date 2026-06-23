@@ -1,24 +1,12 @@
 {
   "version": 2,
   "functions": {
-    "*.php": {
-      "runtime": "vercel-php@0.7.2"
+    "**/*.php": {
+      "runtime": "vercel-php@0.7.3"
     }
   },
   "routes": [
-    { "src": "/", "dest": "/index.php" },
-    { "src": "/login", "dest": "/login.php" },
-    { "src": "/register", "dest": "/register.php" },
-    { "src": "/register-student", "dest": "/register-student.php" },
-    { "src": "/student-login", "dest": "/student-login.php" },
-    { "src": "/student-dashboard", "dest": "/student-dashboard.php" },
-    { "src": "/tutor-dashboard", "dest": "/tutor_dashboard.php" },
-    { "src": "/admin-login", "dest": "/adminlogin.php" },
-    { "src": "/admin-dashboard", "dest": "/admindashboard.php" },
-    { "src": "/dashboard", "dest": "/dashboard.php" },
-    { "src": "/logout", "dest": "/logout.php" },
-    { "src": "/request", "dest": "/request.php" },
-    { "src": "/update-request", "dest": "/update_request.php" },
+    { "src": "/(.*)\\.php", "dest": "/$1.php" },
     { "src": "/(.*)", "dest": "/$1" }
   ]
 }
